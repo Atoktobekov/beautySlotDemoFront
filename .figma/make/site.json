@@ -1,0 +1,10 @@
+{
+  "description": "A service management platform for clients, technicians, administrators, and owners to coordinate bookings, work, and operations in one place.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
